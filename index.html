@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/styles/style.css">
+  <link rel="stylesheet" href="/styles/adaptive.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Upright:wght@300;400;500;600;700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.cdnfonts.com/css/bestermind" rel="stylesheet">
+  <title>Gerícht</title>
+</head>
+
+<body>
+  <div class="wrapper">
+    <header class="container header">
+      <a href=""><img src="/img/Logo.png" class="logo" alt=""></a>
+
+      <nav class="nav-center">
+        <ul class="nav-menu">
+          <li><a class="active" href="#">Home</a></li>
+          <li><a href="#">Pages</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Landing</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <a href="#">Log In / Registration</a>
+        <span class="divider"></span>
+        <a href="#">Book Table</a>
+      </div>
+      <div class="burger-menu" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </header>
+    <div class="mobile-menu">
+      <ul>
+        <li><a href="#" onclick="toggleMenu()">Home</a></li>
+        <li><a href="#" onclick="toggleMenu()">Pages</a></li>
+        <li><a href="#" onclick="toggleMenu()">Contact Us</a></li>
+        <li><a href="#" onclick="toggleMenu()">Blog</a></li>
+        <li><a href="#" onclick="toggleMenu()">Landing</a></li>
+        <li>
+          <div class="divider"></div>
+        </li>
+        <li><a href="#" onclick="toggleMenu()">Log In / Registration</a></li>
+        <li><a href="#" onclick="toggleMenu()">Book Table</a></li>
+      </ul>
+    </div>
+  </div>
+  <section class="first">
+    <div class="hero-text">
+      <span class="bar">#Bar #Gericht</span>
+      <h5>Chase the new Flavour</h5>
+      <img src="/img/key.png" class="spoon" alt="">
+      <h2>The Key To<br>Fine Dining</h2>
+      <p class="text">Sit tellus lobortis sed senectus vivamus molestie. Condimentum volutpat morbi facilisis quam
+        scelerisque sapien. Et, penatibus aliquam amet tellus </p>
+      <a href="#" class="btn">Explore Menu </a>
+    </div>
+
+    <div class="hero-image">
+      <img src="/img/fish.png" alt="">
+    </div>
+
+  </section>
+
+  <section class="history">
+    <div class="history-grid">
+
+      <div class="history-block left">
+        <h2>About Us</h2>
+        <img src="/img/key.png" alt="">
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quis pharetra adipiscing ultrices vulputate
+          posuere tristique. In sed odio nec aliquet eu proin mauris et.
+        </p>
+        <a href="#" class="btn">Know More</a>
+      </div>
+      <div class="history-center">
+        <img src="/img/knife.png" alt="">
+      </div>
+
+      <div class="history-block right">
+        <h2>Our History</h2>
+        <img src="/img/key.png" alt="">
+        <p>
+          Adipiscing tempus ullamcorper lobortis odio tellus arcu volutpat. Risus placerat morbi volutpat
+          habitasse interdum mi aliquam In sed odio nec aliquet.
+        </p>
+        <a href="#" class="btn">Know More</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="special">
+
+    <div class="special-header">
+      <p class="subtitle">Menu That Fits You Palatte</p>
+      <img src="/img/key.png" alt="">
+      <h2>Today’s Special</h2>
+    </div>
+
+    <div class="special-grid">
+
+
+      <div class="menu">
+        <h3>Wine & Beer</h3>
+
+        <div class="menu-item">
+          <div class="menu-text">
+            <p class="name-left">Chapel Hill Shiraz</p>
+            <span class="country-left">AU | Bottle</span>
+          </div>
+          <span class="line"></span>
+          <span class="price">$56</span>
+        </div>
+
+        <div class="menu-item">
+          <div class="menu-text">
+            <span class="name-left">Catena Malbec</span>
+            <span class="country-left">AR | Bottle</span>
+          </div>
+          <span class="line"></span>
+          <span class="price">$59</span>
+        </div>
+
+        <div class="menu-item">
+          <div class="menu-text">
+            <span class="name-left">La Vieille Rosé</span>
+            <span class="country-left">FR | 750 ml</span>
+          </div>
+          <span class="line"></span>
+          <span class="price">$44</span>
+        </div>
+
+        <div class="menu-item">
+          <div class="menu-text">
+            <span class="name-left">Rhino Pale Ale</span>
+            <span class="country-left">CA | 750 ml</span>
+          </div>
+          <span class="line"></span>
+          <span class="price">$31</span>
+        </div>
+
+        <div class="menu-item">
+          <div class="menu-text">
+            <span class="name-left">Irish Guinness</span>
+            <span class="country-left">IE | 750 ml</span>
+          </div>
+          <span class="line"></span>
+          <span class="price">$26</span>
+        </div>
+      </div>
+
+      <div class="special-image">
+        <img src="/img/cocktails.png" alt="">
+      </div>
+
+
+      <div class="menu">
+        <h3>Cocktails</h3>
+
+        <div class="menu-item">
+          <div class="menu-text">
+            <span class="name">Aperol Spritz</span>
+            <span class="country">Aperol | Villa Marchesi prosecco | soda | 30ml</span>
+          </div>
+          <span class="line"></span>
+          <span class="price">$20</span>
+        </div>
+
+        <div class="menu-item">
+          <div class="menu-text">
+            <span class="name">Dark ’N’ Stormy</span>
+            <span class="country">Dark rum | Ginger beer | Slice of lime</span>
+          </div>
+          <span class="line"></span>
+          <span class="price">$16</span>
+        </div>
+
+        <div class="menu-item">
+          <div class="menu-text">
+            <span class="name">Daiquiri</span>
+            <span class="country">Rum | Citrus juice | Sugar</span>
+          </div>
+          <span class="line"></span>
+          <span class="price">$10</span>
+        </div>
+
+        <div class="menu-item">
+          <div class="menu-text">
+            <span class="name">Old Fashioned</span>
+            <span class="country">Bourbon | Brown sugar | Angostura Bitters</span>
+          </div>
+          <span class="line"></span>
+          <span class="price">$31</span>
+        </div>
+
+        <div class="menu-item">
+          <div class="menu-text">
+            <span class="name">Negroni</span>
+            <span class="country">Gin | Sweet Vermouth | Campari | Orange garnish</span>
+          </div>
+          <span class="line"></span>
+          <span class="price">$26</span>
+        </div>
+      </div>
+
+    </div>
+
+    <a href="#" class="btn center">View More</a>
+  </section>
+
+  <section class="chef">
+    <div class="chef_container">
+
+      <div class="believe">
+        <img src="/img/chef.png" alt="">
+      </div>
+
+      <div class="info">
+        <span class="label">Chef’s Word</span>
+        <img src="/img/key.png" alt="">
+        <h2 class="title">What We Believe In</h2>
+        <div class="text-container">
+          <p class="text"><img src="/img/“.png" alt="">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit auctor sit.auctor sit iaculis in arcu. Vulputate
+            nulla lobortis mauris eget sit. Nulla scelerisque scelerisque congue ac consequat, aliquam molestie lectus
+            eu. Congue iaculis integer curabitur semper sit nunc.
+          </p>
+        </div>
+        <div class="author">
+          <h5>Kevin Luo</h5>
+          <p>Chef & Founder</p>
+        </div>
+        <div class="kevin">Kevin Luo</div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="video">
+    <img src="/img/videoo.png" alt="Video preview">
+
+    <button class="play-btn" aria-label="Play video"></button>
+  </div>
+
+  <section class="awards">
+    <img src="/img/Group 87.png" alt="" class="logo">
+
+    <div class="awards-left">
+      <div class="recognition">
+        <p>Awards & recognition</p>
+        <img src="/img/key.png" alt="">
+        <h4>Our Laurels</h4>
+      </div>
+
+      <div class="awards-grid">
+        <div class="first-img">
+          <img src="/img/2.png" alt="">
+          <div>
+            <p>Bib Gourmond</p>
+            <span>Lorem ipsum dolor sit amet, consectetur.</span>
+          </div>
+        </div>
+
+        <div class="third-img">
+          <img src="/img/1.png" alt="">
+          <div>
+            <p>Rising Star</p>
+            <span>Lorem ipsum dolor sit amet, consectetur.</span>
+          </div>
+        </div>
+
+        <div class="second-img">
+          <img src="/img/5.png" alt="">
+          <div>
+            <p>AA Hospitality</p>
+            <span>Lorem ipsum dolor sit amet, consectetur.</span>
+          </div>
+        </div>
+
+        <div class="fourth-img">
+          <img src="/img/3.png" alt="">
+          <div>
+            <p>Outstanding Chef</p>
+            <span>Lorem ipsum dolor sit amet, consectetur.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="beef">
+      <img src="/img/beef.png" alt="">
+      <img src="/img/GG.png" alt="">
+    </div>
+  </section>
+
+  <section class="gallery">
+    <div class="gallery-content">
+      <div class="gallery-text">
+        <p class="gallery-label">Instagram</p>
+        <img src="/img/key.png" alt="">
+        <h2>Photo Gallery</h2>
+        <p class="gallery-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Volutpat mattis ipsum
+          turpis elit elit scelerisque egestas mu.</p>
+        <a href="#" class="btn">View More</a>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="img/gallery1.png" alt="">
+        </div>
+        <div class="gallery-item">
+          <img src="img/gallery2.png" alt="">
+        </div>
+        <div class="gallery-item">
+          <img src="img/gallery3.png" alt="">
+        </div>
+        <div class="gallery-item">
+          <img src="/img/gallery4.png.webp" alt="">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="find">
+      <p>Contact</p>
+      <img src="/img/key.png" alt="">
+      <h4>Find Us</h4>
+      <span>Lane Ends Bungalow, Whatcroft Hall Lane, Rudheath, CW9 7SG</span>
+      <div class="open">
+        <p>Opening Hours</p>
+        <span>Mon - Fri: 10:00 am - 02:00 am</span>
+        <span>Sat - Sun: 10:00 am - 03:00 am</span>
+      </div>
+      <a href="#" class="btn">Visit Us</a>
+    </div>
+    <div class="mohito">
+      <img src="/img/mohito.png" alt="">
+    </div>
+  </section>
+
+  <footer>
+    <div class="newsletter">
+      <p class="newsletter-label">Newsletter</p>
+      <img src="/img/key.png" alt="">
+      <h2>Subscribe To Our Newsletter</h2>
+      <p class="newsletter-description">And never miss latest Updates!</p>
+
+      <form class="newsletter-form">
+        <input type="email" placeholder="Email Address" required>
+        <button type="submit" class="btn">Subscribe</button>
+      </form>
+    </div>
+
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Contact Us</h3>
+        <p>9 W 53rd St, New York, NY 10019, USA</p>
+        <p>+1 212-344-1230</p>
+        <p>+1 212-555-1230</p>
+      </div>
+
+      <div class="footer-section footer-center">
+        <h2 class="footer-logo">GERÍCHT</h2>
+        <p class="footer-quote">"The best way to find yourself is to lose yourself in the service of others."</p>
+        <img src="/img/key.png" alt="" class="footer-key">
+        <div class="social-icons">
+          <a href="#"><img src="/img/facebook.png" alt=""></a>
+          <a href="#"><img src="/img/x.png" alt=""></a>
+          <a href="#"><img src="/img/insta.png" alt=""></a>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h3>Working Hours</h3>
+        <p>Monday-Friday:</p>
+        <p>08:00 am -12:00 am</p>
+        <p>Saturday-Sunday:</p>
+        <p>07:00am -11:00 pm</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>2021 Gerícht. All Rights reserved.</p>
+    </div>
+  </footer>
+  <script>
+    function toggleMenu() {
+      const burger = document.querySelector('.burger-menu');
+      const menu = document.querySelector('.mobile-menu');
+      burger.classList.toggle('active');
+      menu.classList.toggle('active');
+    }
+
+    // Закриття меню при кліку поза ним
+    document.addEventListener('click', function (event) {
+      const burger = document.querySelector('.burger-menu');
+      const menu = document.querySelector('.mobile-menu');
+
+      if (!burger.contains(event.target) && !menu.contains(event.target)) {
+        burger.classList.remove('active');
+        menu.classList.remove('active');
+      }
+    });
+
+    // Закриття меню при зміні розміру екрану
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 1200) {
+        document.querySelector('.burger-menu').classList.remove('active');
+        document.querySelector('.mobile-menu').classList.remove('active');
+      }
+    });
+  </script>
+</body>
+
+</html>
